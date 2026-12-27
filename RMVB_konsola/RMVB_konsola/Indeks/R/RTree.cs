@@ -12,7 +12,7 @@ namespace RMVB_konsola.Indeks.R
 {
     public class RTree : RootHandler
     {
-        public static Rectangle ROOTMBR = new Rectangle(49m, 14.07m, 54.5m, 24.09m);
+        public static Rectangle ROOTMBR = new Rectangle(14.07m, 49m, 24.09m,54.5m);
 
         private RNode root = new RLeaf(ROOTMBR);
 

@@ -88,7 +88,7 @@ namespace UrzadzeniaSImScottplot.okna
         private void Przeslij1_Click(object sender, RoutedEventArgs e) //wariant z prostokatem
         {
             wariant = 0;
-            szukany = new Rectangle(prostkat.Ymin, prostkat.Xmin, prostkat.Ymax, prostkat.Xmax);
+            szukany = new Rectangle(prostkat.Xmin, prostkat.Ymin, prostkat.Xmax, prostkat.Ymax);
 
             List<Decimal> resultDB = new List<Decimal>();
             List<Decimal> resultRTree = new List<Decimal>();
@@ -384,7 +384,7 @@ namespace UrzadzeniaSImScottplot.okna
         {
             wariant = 2;
             blad = false;
-            szukany = new Rectangle(prostkatv2.Ymin, prostkatv2.Xmin, prostkatv2.Ymax, prostkatv2.Xmax);
+            szukany = new Rectangle(prostkatv2.Xmin, prostkatv2.Ymin, prostkatv2.Xmax, prostkatv2.Ymax);
 
             //to do wywalenia
             List<Rectangle> szukane_prostokaty = new List<Rectangle>();

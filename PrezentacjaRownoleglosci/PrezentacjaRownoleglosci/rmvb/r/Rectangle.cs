@@ -16,7 +16,7 @@ namespace Symulacja_strumieni.rmvb.r
 
         public decimal YMax;
 
-        public Rectangle(decimal yMin, decimal xMin, decimal yMax, decimal xMax)
+        public Rectangle(decimal xMin, decimal yMin, decimal xMax, decimal yMax)
         {
             if (xMin > xMax || yMin > yMax)
             {

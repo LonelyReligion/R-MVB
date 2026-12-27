@@ -16,7 +16,7 @@ namespace RMVB_konsola.Indeks.R
 
         public decimal YMax;
 
-        public Rectangle(decimal yMin, decimal xMin, decimal yMax, decimal xMax)
+        public Rectangle(decimal xMin, decimal yMin, decimal xMax, decimal yMax)
         {
             if (xMin > xMax || yMin > yMax)
             {
@@ -29,13 +29,12 @@ namespace RMVB_konsola.Indeks.R
         }
 
         public static bool operator ==(Rectangle a, Rectangle b) {
-            return !(a==b);
+            return (a.XMin == b.XMin) && (a.XMax == b.XMax) && (a.YMin == b.YMin) && (a.YMax == b.YMax);
         }
 
         public static bool operator !=(Rectangle a, Rectangle b)
         {
-            bool wynik = (a.XMin != b.XMin) || (a.XMax != b.XMax) || (a.YMin != b.YMin) || (a.YMax != b.YMax);
-            return wynik;
+            return !(a==b);
         }
 
         public bool Contains(Rectangle other)

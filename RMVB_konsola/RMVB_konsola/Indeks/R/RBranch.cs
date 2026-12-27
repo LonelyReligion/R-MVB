@@ -76,7 +76,7 @@ namespace RMVB_konsola.Indeks.R
 
             foreach (var ch in children)
             {
-                decimal enlargement = Math.Abs(ch.mbr.EnlargedBy(dev.Szerokosc, dev.Dlugosc).Area() - ch.mbr.Area());
+                decimal enlargement = Math.Abs(ch.mbr.EnlargedBy(dev.Dlugosc, dev.Szerokosc).Area() - ch.mbr.Area());
 
                 if (enlargement < minEnlargement)
                 {

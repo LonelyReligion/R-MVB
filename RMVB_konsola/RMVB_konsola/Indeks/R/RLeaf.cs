@@ -97,8 +97,8 @@ namespace RMVB_konsola.Indeks.R
 
             foreach (Urzadzenie dev in devices)
             {
-                decimal distP = pNode.mbr.EnlargedBy(dev.Szerokosc, dev.Dlugosc).Area() - pNode.mbr.Area();
-                decimal distK = kNode.mbr.EnlargedBy(dev.Szerokosc, dev.Dlugosc).Area() - kNode.mbr.Area();
+                decimal distP = pNode.mbr.EnlargedBy(dev.Dlugosc, dev.Szerokosc).Area() - pNode.mbr.Area();
+                decimal distK = kNode.mbr.EnlargedBy(dev.Dlugosc, dev.Szerokosc).Area() - kNode.mbr.Area();
                 decimal diff = Math.Abs(distP - distK);
 
                 if (diff > maxDiff)

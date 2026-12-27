@@ -131,7 +131,7 @@ namespace RMVB_konsola
         }
 
         public Rectangle generujProstokatDeterministycznie() {
-            return new Rectangle(50, 15, 52, 19);
+            return new Rectangle(15, 50, 19, 52);
         }
 
         public Rectangle generujProstokat() {
@@ -148,7 +148,7 @@ namespace RMVB_konsola
                 dlugosc = dlugosc / 100.0m;
                 dlugosci.Add(dlugosc);
             }
-            return new Rectangle(szerokosci.Min(), dlugosci.Min(), szerokosci.Max(), dlugosci.Max());
+            return new Rectangle(dlugosci.Min(), szerokosci.Min(), dlugosci.Max(), szerokosci.Max());
         }
 
         public Pomiar generujLosowyPomiar() {

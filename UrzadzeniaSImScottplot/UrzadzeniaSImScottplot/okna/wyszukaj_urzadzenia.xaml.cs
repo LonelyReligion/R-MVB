@@ -65,7 +65,7 @@ namespace UrzadzeniaSImScottplot.okna
         {
             //tu wykonamy test i przekazemy wynik do MainWindow
 
-            rect = new Rectangle(prostkat.Ymin, prostkat.Xmin, prostkat.Ymax, prostkat.Xmax);
+            rect = new Rectangle(prostkat.Xmin, prostkat.Ymin, prostkat.Xmax, prostkat.Ymax);
             Stopwatch sw;
             sw = Stopwatch.StartNew();
             List<List<Urzadzenie>> cnt_1 = new List<List<Urzadzenie>>();

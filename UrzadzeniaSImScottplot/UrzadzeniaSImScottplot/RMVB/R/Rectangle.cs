@@ -16,7 +16,7 @@ namespace UrzadzeniaSImScottplot
 
         public Decimal YMax;
 
-        public Rectangle(Decimal yMin, Decimal xMin, Decimal yMax, Decimal xMax)
+        public Rectangle(Decimal xMin, Decimal yMin, Decimal xMax, Decimal yMax)
         {
             if ((xMin > xMax) || (yMin > yMax)) {
                 throw new ArgumentException("\"min\" coordinates must be less than the \"max\" ones");
