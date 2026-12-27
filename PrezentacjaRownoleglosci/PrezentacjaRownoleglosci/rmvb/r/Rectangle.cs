@@ -35,8 +35,7 @@ namespace Symulacja_strumieni.rmvb.r
 
         public static bool operator !=(Rectangle a, Rectangle b)
         {
-            bool wynik = (a.XMin != b.XMin) || (a.XMax != b.XMax) || (a.YMin != b.YMin) || (a.YMax != b.YMax);
-            return wynik;
+            return !(a==b);
         }
 
         public bool Contains(Rectangle other)
