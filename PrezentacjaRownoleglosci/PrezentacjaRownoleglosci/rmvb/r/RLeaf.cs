@@ -167,10 +167,5 @@ namespace Symulacja_strumieni.rmvb.r
             }
             return result;
         }
-
-        public override (List<int>, decimal, decimal) FindSpaceAggregate(Rectangle rect)
-        {
-            throw new NotImplementedException();
-        }
     }
 }
